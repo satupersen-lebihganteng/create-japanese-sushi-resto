@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!--Meta Tag Wajib: Mengatur Karakter bahasa & responsivitas di layar HP/Desktop-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alfa-ya Sushi Bar | Authentic Japanese Dining & Omakase</title>
+
+    <!--Importig Fonts dari Google Fonts:
+        1. Cinzel            : buat memberikan kesan mewah dan klasik buat judul.
+        2. Plus Jakarta Sans : Font modern yg sangat rapih buat di baca di web.
+        3. Noto Serif JP     : Font khusus buat aksara jepang (Kanji/Hiragana/Katakana).-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Serif+JP:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!--Menghubungkan ke file css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+         1. NAVBAR (Header navigasi atas)
+         Fungsinya adalah untuk Memudahkan pengunjung buat berpindah section & melihat keranjang belanja
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+         <header class="navbar">
+            <div class="logo">
+                <!-- Katakana 'アルファ屋' dibaca: A-ru-fu-a-ya -->
+                 <span class="kanji-logo">アルファ屋</span>
+                 <span class="brand-name">ALFA-YA SUSHI</span>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">Filosofi</a>
+                <a href="#menu">Menu</a>
+                <a href="#reservation">Reservasi</a>
+                <a href="#location">Lokasi</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!--tombol keranjang belanja dengan badge counter -->
+                <button id="cart-btn" class="btn-cart" aria-label="Buka keranjang belanja">
+                    🛒 <span class="cart-text">keranjang</span>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </button>
+            </div>
+         </header>
+
+
+         <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+              2. HERO SECTION (banner utama)
+                 fungsinya adalah buat menarik perhatian pertama kali pas web di buka (first immpression) 
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+                 <section id="home" class="hero">
+                    <div class="hero-overlay"></div> <!--layer gelalp agar teks tetep jalan di atas background-->
+                    <div class="hero-content">
+                        <p class="sub-tagline">江戸前寿司 • TRADITION & ELEGANCE</p>
+                        <h1>The Art of Authentic Edomae Sushi</h1>
+                        <p class="description">
+                            Selamat datang di <strong>Alfa-ya Sushi Bar</strong>. Nikmati mahakarya sushi otentik gaya Edomae buatan master chef dengan racikan bumbu khas dan bahan-bahan segar pilihan.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#reservation" class="btn-primary">Reservasi-Meja</a>
+                            <a href="#menu" class="btn-secondary">Lihat Menu</a>
+                        </div>
+                    </div>
+                 </section>
+
+        <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+               3. ABOUT / FILOSOFI SECTION 
+                  fungsinya adalah memberikan cerita/vibe otentik keahlian memasak khas jepang.
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+                  <section id="about" class="about">
+                    <div class="container about-wrapper">
+                        <div class="about-text">
+                            <span class="section-tag">匠の ketelitian MASTER CHEF</span>
+                            <h2>Dedikasi Rasa & Kualitas Tanpa Kompromi</h2>
+                            <p>
+                                Di <em>Alfa-ya Sushi Bar</em>, Kami percaya bahwa setiap potong sushi adalah perpaduan antara seni, tradisi, dan ketelitian tinggi. Menggunakan teknik tradisional <strong>Edomae</strong>, kami menyajikan rasa alami terbaik dari setiap ikan.
+                            </p>
+                            <p>
+                                Beras sushi diolah khusus dengan racikan cuka beras merah otentik, disajikan diatas meja kayu Hinoki hangat untuk menciptakan pengalaman kuliner yang tiada tanding.
+                            </p>
+
+                            <div class="highlights-grid">
+                                <div class="highlight-item">
+                                    <h4>🐟 Fresh Daily</h4>
+                                    <p>Ikan segar berkualitas tinggi dikirim setiap pagi</p>
+                                </div>
+                                <div class="highlight-item">
+                                    <h4>🌾 Premium Rice</h4>
+                                    <p>Beras khas jepang dipadukan dengan cuka otentik.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-image">
+                            <!--tempat foto chef / pembuatan sushi-->
+                            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=1000&auto=format&fit=crop" alt="Proses pembuatan sushi di Alfa-ya Sushi Bar">
+                        </div>
+                    </div>
+                  </section>
+
+                  <!-- interacitve menu sesi -->
+                   <section id="menu" class="menu-section">
+                        <div class="container">
+                            <div class="section-header">
+                                <span class="section-tag">お品書き • MENU KAMI</span>
+                                <h2>Koleksi Hidangan Spesial Alfa-ya</h2>
+                            </div>
+
+                    <!--  -->
+                        </div>
+                   </section>
+</body>
+</html>
