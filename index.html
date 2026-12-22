@@ -163,6 +163,55 @@
                    </section>
 
 
-                   
+                   <!-- sesi reservasi (From booking)
+                   memungkinkan pengunjung booking meja omakase / Dine-in secara langsung. 
+                   -->
+                   <section class="reservation" id="reservation-section">
+                    <div class="container reservation-wrapper">
+                        <div class="reservation-info">
+                            <span class="section-tag">予約 • RESERVASI</span>
+                            <h2>Pesan Meja Omakase Anda</h2>
+                            <p>Rasakan pengalaman bersantap eksklusif di hadapan Master Chef kami secara langsung. Tempat sangat terbatas setiap harinya.</p>
+                            <ul class="res-info-list">
+                                <li>⏰ <strong>Lunch Session:</strong> 12:00 - 14:30 WIB</li>
+                                <li>🌙 <strong>Dinner Session:</strong> 18:00 - 21:30 WIB</li>
+                                <li>📍 <strong>Private Room Available</strong></li>
+                            </ul>
+                        </div>
+
+                        <form class="reservation-form" id="booking-form">
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text" id="name" placeholder="Contoh: Master Alfa" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">Tanggal</label>
+                                    <input type="date" id="date" required>
+                                </div>
+                                <div class="form-group">
+                                <label for="guests">Jumlah Tamu</label>
+                                <select id="guest" required>
+                                    <option value="1">1 Orang</option>
+                                    <option value="2" selected>2 Orang</option>
+                                    <option value="4">4 Orang</option>
+                                    <option value="6">Private Room (6+ Orang)</option>
+                                </select>
+                            </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="session">Sesi Bersantap</label>
+                                <select id="session" required>
+                                    <option value="launch">Lunch Session (12:00 - 14:30)</option>
+                                    <option value="dinner">Dinner Session (18:00 - 21:30)</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="btn-primary btn-block">Konfirmasi Booking</button>
+                        </form>
+                    </div>
+                   </section>
 </body>
 </html>
